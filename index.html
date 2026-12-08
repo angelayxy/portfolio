@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angela Yang</title>
+<meta name="description" content="Angela Yang: AI agent systems that do real operations work, with a human on every decision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+h2{text-wrap:balance}
+p{text-wrap:pretty}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#111;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid #111;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#111;color:#fff;padding:8px 14px}
+.skip:focus{left:8px}
+.wrap{max-width:960px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.mono b{font-weight:500}
+.mono{font-family:var(--mono);font-size:12.5px;line-height:1.6;font-weight:300;text-transform:uppercase;letter-spacing:.06em}
+
+header{display:flex;justify-content:space-between;gap:16px;padding:28px 0 0}
+header nav{display:flex;gap:28px}
+header a{text-decoration:none}
+header a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.intro{margin:clamp(72px,10vw,120px) 0 0}
+.intro h1{font-weight:400;font-size:clamp(15.4px,1.96vw,22.4px);line-height:1.4;letter-spacing:-.01em;margin:0;max-width:38em;text-wrap:pretty}
+.facts{margin:clamp(40px,6vw,64px) 0 clamp(80px,11vw,130px);display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:clamp(28px,5vw,64px);row-gap:2px;max-width:100%}
+.facts dt,.facts dd{margin:0}
+.facts dd:first-of-type{margin-bottom:8px}
+.facts dt{font-weight:500}
+.facts .brk{display:none}
+@media (min-width:760px){.facts .brk{display:inline}}
+@media (min-width:760px){.facts .at{white-space:nowrap}}
+.facts .split{display:flex;justify-content:space-between;gap:12px 40px;flex-wrap:wrap}
+@media (max-width:899px){.facts{grid-template-columns:1fr;row-gap:0}.facts dd{margin-bottom:14px}.facts dd:first-of-type{margin-bottom:14px}.facts .split{flex-wrap:wrap}}
+
+section{padding:0 0 clamp(88px,12vw,150px)}
+section h2{font-family:var(--sans);font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(16px,1.8vw,20px);line-height:1.5;margin:0 0 18px}
+section h2 .mono{display:inline;margin:0 14px 0 0;color:#777;font-size:12.5px;vertical-align:.1em}
+
+.player{position:relative;background:#eee;aspect-ratio:16/9;overflow:hidden}
+.player img,.player iframe{position:absolute;inset:0;width:100%;height:100%;display:block;border:0;object-fit:cover}
+.ns{position:absolute;inset:0;display:grid;place-items:center;font-size:14px}
+.play{position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;border:1px solid #111;background:#fff;cursor:pointer;display:grid;place-items:center}
+.play:hover{background:#111}
+.play:hover path{fill:#fff}
+.play svg{width:22px;height:22px;margin-left:3px}
+.player.playing .play,.player.playing img{display:none}
+.note{font-family:var(--sans);font-size:15px;line-height:1.5;margin:16px 0 0;max-width:40em;text-wrap:pretty}
+.open{border-bottom:1px dashed #888}
+
+footer{padding:0 0 48px;color:#777}
+footer a{text-decoration:none;border-bottom:1px solid #777}
+
+@media (max-width:640px){.play{width:60px;height:60px}.mono{font-size:12.5px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<div class="wrap">
+
+  <header class="mono">
+    <span>Angela Yang</span>
+    <nav aria-label="Contact"><a href="https://www.linkedin.com/in/angelayxy/">LinkedIn</a><a href="mailto:yxiaoyu@gmail.com">Email</a></nav>
+  </header>
+
+  <div class="intro">
+    <h1>I build AI systems that run the business side of creative work, so designers can focus on their craft. I spent five years in communications and partnerships across art, design and architecture, winning the funding and coverage that brought in the next project.</h1>
+  </div>
+
+  <!-- Logo slot (add your own file): <img src="images/gsd.svg" alt="Harvard University Graduate School of Design"> -->
+  <dl class="facts mono">
+    <dt>Open to</dt><dd>Marketing, partnerships and operations roles on creative teams</dd>
+    <dt>Currently</dt><dd>MDes candidate, Harvard Graduate School of Design, Expected May 2028</dd>
+    <dt aria-hidden="true"></dt><dd>Interdisciplinary coursework in brand marketing and AI governance<br class="brk"> <span class="at">at Harvard Business School and Kennedy School</span></dd>
+  </dl>
+
+  <main id="work">
+
+    <section aria-labelledby="t1">
+      <h2 id="t1"><span class="mono">01</span>Deck Compiler and Daily Brief</h2>
+      <div class="player" data-player data-provider="vimeo" data-id="1253494219" data-hash="" data-title="Deck Compiler and Daily Brief">
+        <img src="posters/video1.jpg" alt="" width="1280" height="720" decoding="async">
+        <button class="play" type="button" aria-label="Play video: Deck Compiler and Daily Brief"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z" fill="#111"/></svg></button>
+        <noscript><a class="ns" href="https://vimeo.com/1253494219">Watch the video</a></noscript>
+      </div>
+      <p class="note">A daily Slack brief of new-project signals, then a deck compiler that builds a PDF intro deck from past work. Built solo at Leong Leong in 2026: deck prep went from 4–5 hours to a 15–20 minute review. Re-creation with sample data, no client names.</p>
+    </section>
+
+
+
+  </main>
+
+  <footer class="mono">
+    <a href="https://www.linkedin.com/in/angelayxy/">LinkedIn</a> &nbsp; <a href="mailto:yxiaoyu@gmail.com">Email</a>
+  </footer>
+</div>
+
+<script>
+(function(){
+  // No orphans: glue the last words of every heading/paragraph so no short last line, even where text-wrap is unsupported
+  function glue(el,n){
+    var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),last=null,t;
+    while(t=w.nextNode()){if(t.nodeValue.trim())last=t;}
+    if(!last)return;
+    var parts=last.nodeValue.replace(/\s+$/,'').split(' ');
+    if(parts.length<=n)return;
+    var tail=parts.splice(parts.length-n).join('\u00a0');
+    last.nodeValue=parts.join(' ')+' '+tail;
+  }
+  [].forEach.call(document.querySelectorAll('h1,h2,.note,.facts dd,.facts dd span:not(.at)'),function(e){glue(e,e.tagName==='P'||e.tagName==='H1'?3:2);});
+  var players=[].slice.call(document.querySelectorAll('[data-player]'));
+  function embed(p){
+    var id=p.dataset.id,h=p.dataset.hash;
+    if(p.dataset.provider==='youtube')
+      return 'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0&playsinline=1&modestbranding=1';
+    return 'https://player.vimeo.com/video/'+id+'?autoplay=1&title=0&byline=0&portrait=0'+(h?'&h='+h:'');
+  }
+  function reset(p){
+    var f=p.querySelector('iframe');
+    if(f){f.remove();}
+    p.classList.remove('playing');
+  }
+  players.forEach(function(p){
+    p.querySelector('.play').addEventListener('click',function(){
+      players.forEach(function(o){if(o!==p)reset(o);});
+      var f=document.createElement('iframe');
+      f.src=embed(p);
+      f.title='Video: '+p.dataset.title;
+      f.allow='autoplay; fullscreen; picture-in-picture';
+      f.setAttribute('allowfullscreen','');
+      p.appendChild(f);
+      p.classList.add('playing');
+      f.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
